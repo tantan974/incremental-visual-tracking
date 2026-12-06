@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+*.mp4
+*.avi
+*.npz
+output/
+experiments/runs/
+experiments/sheets/
+data/*.mp4
+.venv/
